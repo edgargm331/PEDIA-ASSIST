@@ -1,0 +1,20 @@
+{
+  "name": "Pedi Assist — Pediatría & Urgencias Pediátricas",
+  "short_name": "Pedi Assist",
+  "description": "Asistente clínico offline para Pediatría: conversor mg/kg a mL con tope adulto, signos vitales por edad, Holliday-Segar + déficit, Planes OMS, Schwartz, PALS/RCP/TET, Westley, Pulmonary Score, Bronquiolitis, PECARN, Rochester, Capurro/Apgar/Silverman, Cartilla de Vacunación MX, recetas Art. 29-30 RIS con candados pediátricos y notas NOM-004.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
